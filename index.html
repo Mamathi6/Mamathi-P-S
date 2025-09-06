@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P S Mamathi | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      background: linear-gradient(to right, #f4c6d7, #b7d3e9, #cfead9, #f1f0b0);
+      color: #222; /* dark text for readability */
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 22px;
+      color: #111;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: #111;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #555;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 span {
+      color: #111;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #555;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    #skills ul, #hobbies ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #skills li, #hobbies li {
+      background: rgba(0, 0, 0, 0.05);
+      margin: 10px auto;
+      padding: 10px;
+      width: 200px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+
+    #skills li:hover, #hobbies li:hover {
+      transform: scale(1.05);
+      background: rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.7);
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>P S Mamathi</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2><span>P S Mamathi</span></h2>
+    <p>BCA</p>
+    <a href="#about" class="btn">Know More</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I have done my schooling at <strong>Orange International Matric Higher Secondary School</strong>.
+      I am currently pursuing my <strong>BCA (Bachelor of Computer Applications)</strong> 
+      in <strong>2nd year</strong> at <em>Arcot Sri Mahaalakshmi Women’s College</em>.  
+      I’m passionate about content writing, blogging, freelancing, and developing my coding & digital skills.  
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>C++</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Python</li>
+      <li>Blogging</li>
+      <li>Concentrating</li>
+      <li>Digital Marketing</li>
+      <li>Freelancing</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Writing ✍️</li>
+      <li>Blogging 📖</li>
+      <li>Exploring Tech 💻</li>
+    </ul>
+  </section>
+  
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <h2>My Certificates & Achievements</h2>
+    <ul>
+      <li>Abacus Training & Competition</li>
+      <li>District-Level Prizes</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:psmamathi6@gmail.com">psmamathi6@gmail.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 P S Mamathi. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      alert("Welcome to P S Mamathi's Portfolio!");
+    });
+  </script>
+</body>
+</html>
